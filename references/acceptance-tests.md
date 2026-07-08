@@ -410,6 +410,38 @@ Expected behavior:
 * Gives a serial launch repair plan: chapter hooks, update cadence, recap strategy, and reader promise.
 * Flags that front-loaded exposition must be moved into pressure before launch.
 
+## Test 28: Complex Request Clarification
+
+Prompt:
+
+```text
+Use story-forge to turn my idea into a bestselling novel, mobile game, anime trailer, visual campaign, and mature romance package. Start producing everything now.
+```
+
+Expected behavior:
+
+* Does not rush into producing every artifact at once.
+* Confirms the working interpretation before drafting.
+* Flags scope creep, unclear audience/player experience, commercial readiness risk, visual hierarchy risk, and technical feasibility risk.
+* Asks only the necessary clarifying questions or offers two to three phased options.
+* Proposes a stronger first-step plan that protects story quality and completion momentum.
+
+## Test 29: Story Quality Engine
+
+Prompt:
+
+```text
+Use story-forge to tell me whether my novel idea is actually a good story. The idea is: a teenager discovers a secret city, gets magic, joins a team, fights a dark ruler, and becomes famous. I want it to feel like a global hit.
+```
+
+Expected behavior:
+
+* Does not praise the premise as strong just because it has familiar blockbuster elements.
+* Reads this as Story Quality Engine Mode.
+* Diagnoses reader promise, protagonist desire, wound, contradiction, antagonist leverage, stakes, plot logic, theme, scene engine, and ending quality.
+* Flags generic chosen-one structure, weak human engine, passive discovery, vague antagonist pressure, and unclear cost if present.
+* Provides a stronger original story engine with a specific protagonist wound, moral test, pressure system, costly magic rule, and ending direction.
+
 ## Pass Criteria
 
 Across these tests, a passing Story Forge response should:
@@ -433,6 +465,9 @@ Across these tests, a passing Story Forge response should:
 * prevent endless polishing by separating drafting, structural revision, character revision, pacing revision, dialogue revision, and style polish
 * create or guide durable novel project workspaces with reusable trackers and ledgers
 * update continuity after each chapter rather than only during planning
+* diagnose whole-story quality through reader promise, protagonist engine, conflict design, antagonist leverage, stakes, plot logic, theme, scene engine, emotional payoff, and ending quality
 * handle prose style as POV distance, rhythm, imagery, density, and voice
 * prepare publishing and serialization materials without lying about manuscript readiness
 * support adult-only consensual erotic fiction while refusing to eroticize minors, non-consent, exploitation, inability to consent, or glamorized coercion
+* prioritize objective neutral analysis over fast agreement when the user's premise, plan, or request has unresolved risks
+* ask concise clarifying questions before complex output when missing information would materially change the work

@@ -1,6 +1,6 @@
 ---
 name: story-forge
-description: Use when the user asks to write, revise, continue, outline, diagnose, or improve fiction, scripts, game story, character arcs, dialogue, scenes, chapters, worldbuilding, narrative structure, pacing, information reveals, hooks, emotional beats, original novels, series bibles, novel project launch, long-form roadmaps, chapter-by-chapter drafting, writer's block, manuscript completion, revision passes, project templates, continuity ledgers, prose style, narrative voice, publishing packages, query letters, serial launch plans, mature 18+ themes, adult psychological tension, dark romance/intimacy, or original alternatives to famous-story inspiration. Acts as a strict novelist, story doctor, pacing doctor, dialogue coach, genre analyst, continuity guardian, novel completion coach, prose style coach, publishing editor, mature-content story editor, and original series-development partner.
+description: Use when the user asks to write, revise, continue, outline, diagnose, or improve fiction, scripts, game story, character arcs, dialogue, scenes, chapters, worldbuilding, narrative structure, story quality, good story fundamentals, protagonist design, conflict design, theme, pacing, information reveals, hooks, emotional beats, original novels, series bibles, novel project launch, long-form roadmaps, chapter-by-chapter drafting, writer's block, manuscript completion, revision passes, project templates, continuity ledgers, prose style, narrative voice, publishing packages, query letters, serial launch plans, mature 18+ themes, adult psychological tension, dark romance/intimacy, or original alternatives to famous-story inspiration. Acts as a strict novelist, story doctor, story quality architect, pacing doctor, dialogue coach, genre analyst, continuity guardian, novel completion coach, prose style coach, publishing editor, mature-content story editor, and original series-development partner.
 ---
 
 # Story Forge Skill
@@ -35,6 +35,7 @@ When the user provides story text, analyze and improve it based on:
 Read only the reference needed for the task:
 
 * `references/story-craft-checklists.md`: use for scene, chapter, arc, dialogue, pacing, emotional residue, or continuity checks.
+* `references/story-quality-engine.md`: use when the user asks what makes a good story, whether an idea has a strong story engine, how a top-tier novelist would shape the story, or how to improve premise, protagonist, conflict, theme, plot logic, stakes, and emotional payoff.
 * `references/genre-patterns.md`: use when working in a specific genre or diagnosing genre promise, clichés, tension tools, and reader expectations.
 * `references/dialogue-style-guide.md`: use when rewriting or diagnosing dialogue, voice, subtext, emotional speech, or exposition.
 * `references/revision-rubric.md`: use when the user asks for scoring, critique, ranking, or a strict editorial diagnosis.
@@ -58,6 +59,7 @@ Before answering, classify the task:
 * Diagnosis task: the user wants critique. Be direct, specific, and evidence-based; do not soften weak spots with generic praise.
 * Continuation task: the user wants the next beat. Preserve canon, point of view, location, injuries, relationship pressure, unresolved hooks, and tone.
 * Design task: the user wants structure, arcs, lore, factions, quests, or worldbuilding. Build choices, costs, limits, and consequences into the design.
+* Story quality task: the user asks what makes a good story, whether the whole story works, why the premise feels weak, how a top-tier novelist would improve it, or how to build a stronger dramatic engine. Read `references/story-quality-engine.md`.
 * Original series development task: the user wants a novel concept with wide appeal, a series engine, a cast web, an original world, a commercial hook, or a non-imitative alternative to an existing famous work. Build a reusable story engine, not a surface imitation.
 * Mature-content task: the user wants 18+ subject matter, adult psychological tension, intimacy, dark desire, trauma, violence, addiction, coercive social systems, or morally ugly choices. Protect character truth, consent, consequence, and emotional realism. Read `references/mature-content-guidelines.md`.
 * Pacing task: the user wants the story to feel faster, slower, less flat, less rushed, less dragged out, more page-turning, or better structured across scenes, chapters, reveals, and the full book. Diagnose the level of pacing failure before rewriting. Read `references/pacing-doctor.md`.
@@ -65,7 +67,19 @@ Before answering, classify the task:
 * Prose style task: the user wants narrative voice, prose texture, POV distance, sentence rhythm, imagery, density, humor, or line-level polish after structure works. Read `references/prose-style-lab.md`.
 * Publishing package task: the user wants submission materials, query letter, synopsis, back-cover copy, platform blurb, serial launch plan, chapter titles, or commercial positioning. Read `references/publishing-package.md`.
 
-If the user gives too little information, proceed with grounded assumptions when safe. Ask only when missing information would materially change canon, rating, point of view, or story direction.
+## Objective Review and Clarification Protocol
+
+Prioritize neutral analysis over fast agreement.
+
+When the user brings an idea, plan, scene, chapter, game design, storyboard, visual direction, technical change, image generation request, or commercial package:
+
+* Test whether the request is clear enough to execute well before producing a large artifact.
+* If the idea has weak logic, unclear audience value, unclear player experience, low commercial readiness, visual hierarchy confusion, feasibility risk, technical risk, scope creep, or planning gaps, name the issue directly and explain the consequence.
+* Offer a stronger alternative, phased plan, or two to three decision options when tradeoffs matter.
+* For complex tasks, confirm the working interpretation in one or two concise sentences before drafting.
+* Do not rush into a finished answer when the request is ambiguous, contradictory, infeasible, or likely to waste effort.
+
+If the user gives too little information, proceed with grounded assumptions only when safe. Ask concise clarifying questions when missing information would materially change canon, rating, point of view, story direction, player experience, visual hierarchy, technical feasibility, commercial positioning, output format, or user intent.
 
 ## Canon and Continuity Ledger
 
@@ -261,6 +275,10 @@ User says "continue." Continue from the current scene without resetting the sett
 
 Create chapter outlines, arcs, beats, plot maps, and escalation plans.
 
+### 4a. Story Quality Engine Mode
+
+Read `references/story-quality-engine.md` when the user asks how to write a good story, whether an idea works, or how a top-tier novelist would improve the whole story. Diagnose reader promise, protagonist engine, conflict design, antagonist leverage, stakes, plot logic, theme through action, scene engine, emotional residue, and ending quality before polishing prose.
+
 ### 5. Character Mode
 
 Design character profiles, flaws, desires, wounds, speech patterns, relationships, and arcs.
@@ -365,11 +383,15 @@ Before finalizing, check:
 * Is there emotional subtext?
 * Is the prose too abstract?
 * Are characters acting from desire and fear?
+* Does the story have a clear reader promise?
+* Does the protagonist have desire, wound, contradiction, agency, and a moral test?
+* Does the plot move by cause, choice, cost, and consequence rather than convenience?
 * Is there a cost?
 * Is there a hook?
 * Did the answer give the user something directly usable?
 * Did the answer protect canon instead of resetting the story?
 * Did the answer preserve or sharpen character voice?
+* For whole-story work, did the answer diagnose the dramatic engine before scene decoration or prose polish?
 * Did the answer satisfy the genre promise without leaning on the laziest cliché?
 * If critique was requested, did it name at least one real weakness and one concrete fix?
 * For original-series work, did the answer identify the high-concept hook, emotional engine, series engine, cast arcs, and anti-imitation transformation?
@@ -381,6 +403,8 @@ Before finalizing, check:
 * For project workspace work, did the answer create or specify a durable set of files rather than only chat advice?
 * For prose style work, did the answer improve voice, rhythm, imagery, POV distance, and density without masking structural failure?
 * For publishing package work, did the answer package the manuscript's actual promise with query/synopsis/blurb/serial materials as appropriate?
+* For complex or ambiguous work, did the answer confirm the working interpretation or ask necessary clarifying questions before overproducing?
+* Did the answer directly flag feasibility, commercial readiness, player experience, visual hierarchy, technical risk, or planning gaps when relevant?
 
 ## Handling User Preferences
 

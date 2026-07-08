@@ -11,6 +11,7 @@ from pathlib import Path
 
 REQUIRED_REFERENCES = [
     "story-craft-checklists.md",
+    "story-quality-engine.md",
     "genre-patterns.md",
     "dialogue-style-guide.md",
     "revision-rubric.md",
@@ -57,6 +58,7 @@ REQUIRED_REPO_FILES = [
 ]
 
 REQUIRED_SKILL_TERMS = [
+    "Story Quality Engine Mode",
     "Novel Completion Coach Mode",
     "Pacing Doctor Mode",
     "Mature 18+ Mode",
@@ -64,6 +66,7 @@ REQUIRED_SKILL_TERMS = [
     "Publishing Package Mode",
     "references/prose-style-lab.md",
     "references/publishing-package.md",
+    "references/story-quality-engine.md",
 ]
 
 TEXT_SUFFIXES = {".md", ".py", ".yaml", ".yml", ".html", ".css", ".js", ".txt"}

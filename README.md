@@ -19,6 +19,7 @@ story-forge helps Codex act as a strict novelist, story doctor, pacing doctor, l
 
 | Mode | What it helps with |
 | --- | --- |
+| Story Quality Engine | Diagnose whether a story has a strong reader promise, protagonist engine, conflict design, stakes, theme, plot logic, emotional payoff, and earned ending. |
 | Novel Completion Coach | Launch a novel, build a full-book roadmap, write chapter by chapter, diagnose writer's block, track continuity, and revise by draft stage. |
 | Pacing Doctor | Fix dragging setup, rushed climaxes, weak chapter hooks, reveal timing, event-list narration, and whole-book rhythm. |
 | Story Doctor | Diagnose weak scenes, flat conflict, missing costs, unclear motivation, continuity breaks, and genre promise failures. |
@@ -31,7 +32,7 @@ story-forge helps Codex act as a strict novelist, story doctor, pacing doctor, l
 
 * SKILL.md: core skill instructions and trigger description
 * agents/openai.yaml: Codex UI metadata and invocation prompt
-* references/: writing checklists, genre patterns, dialogue guide, mature-content rules, pacing doctor rules, novel completion coaching, prose style lab, publishing package guidance, revision rubric, scene templates, acceptance tests, and original series-development guidance
+* references/: story quality engine, writing checklists, genre patterns, dialogue guide, mature-content rules, pacing doctor rules, novel completion coaching, prose style lab, publishing package guidance, revision rubric, scene templates, acceptance tests, and original series-development guidance
 * assets/novel-project-template/: reusable project files for long-form fiction workspaces
 * scripts/: project creation and skill contract validation helpers
 * examples/: high-standard example outputs for common workflows
