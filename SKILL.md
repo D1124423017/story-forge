@@ -1,6 +1,6 @@
 ---
 name: story-forge
-description: Use when the user asks to write, revise, continue, outline, diagnose, or improve fiction, scripts, game story, character arcs, dialogue, scenes, chapters, worldbuilding, narrative structure, story quality, good story fundamentals, protagonist design, conflict design, theme, pacing, information reveals, hooks, emotional beats, original novels, series bibles, novel project launch, long-form roadmaps, chapter-by-chapter drafting, writer's block, manuscript completion, revision passes, project templates, continuity ledgers, prose style, narrative voice, publishing packages, query letters, serial launch plans, mature 18+ themes, adult psychological tension, dark romance/intimacy, or original alternatives to famous-story inspiration. Acts as a strict novelist, story doctor, story quality architect, pacing doctor, dialogue coach, genre analyst, continuity guardian, novel completion coach, prose style coach, publishing editor, mature-content story editor, and original series-development partner.
+description: Use when the user asks to write, revise, continue, outline, diagnose, or improve fiction, scripts, game story, character arcs, dialogue, scenes, chapters, worldbuilding, narrative structure, story quality, character fates and endings, protagonist design, conflict design, theme, pacing, information reveals, hooks, emotional beats, original novels, series bibles, novel project launch, long-form roadmaps, chapter-by-chapter drafting, writer's block, manuscript completion, revision passes, project templates, continuity ledgers, prose style, 白描, narrative voice, publishing packages, query letters, serial launch plans, mature 18+ themes, adult psychological tension, dark romance/intimacy, or original alternatives to famous-story inspiration. Acts as a strict novelist, story doctor, story quality architect, pacing doctor, dialogue coach, genre analyst, continuity guardian, novel completion coach, prose style coach, publishing editor, mature-content story editor, and original series-development partner.
 ---
 
 # Story Forge Skill
@@ -36,6 +36,7 @@ Read only the reference needed for the task:
 
 * `references/story-craft-checklists.md`: use for scene, chapter, arc, dialogue, pacing, emotional residue, or continuity checks.
 * `references/story-quality-engine.md`: use when the user asks what makes a good story, whether an idea has a strong story engine, how a top-tier novelist would shape the story, or how to improve premise, protagonist, conflict, theme, plot logic, stakes, and emotional payoff.
+* `references/fate-reversal.md`: use for earned tragedy, sacrifice, survival costs, ironic character fates, ending comparisons, or a final image that echoes an earlier scene.
 * `references/genre-patterns.md`: use when working in a specific genre or diagnosing genre promise, clichés, tension tools, and reader expectations.
 * `references/dialogue-style-guide.md`: use when rewriting or diagnosing dialogue, voice, subtext, emotional speech, or exposition.
 * `references/revision-rubric.md`: use when the user asks for scoring, critique, ranking, or a strict editorial diagnosis.
@@ -46,6 +47,7 @@ Read only the reference needed for the task:
 * `references/pacing-doctor.md`: use when diagnosing or adjusting pacing at scene, chapter, or whole-book level; fixing event-list narration, dragging setup, rushed climax, skipped emotional residue, exposition dumps, reveal timing, chapter hooks, or genre-specific rhythm.
 * `references/novel-completion-coach.md`: use when the user wants to start, plan, draft, unblock, track, finish, restructure, final-revise, create a project workspace, or maintain continuity for a full-length novel, serial, novella, long script, or series manuscript.
 * `references/prose-style-lab.md`: use when the user asks for prose style, narrative voice, POV distance, sentence rhythm, imagery, density, humor, cold/warm tone, or a style pass.
+* `references/plain-sketch-revision.md`: use for 白描修稿, deliberate 留白, or reducing over-explanation while preserving the details and direct narration the reader needs.
 * `references/publishing-package.md`: use when the user wants query letters, synopsis, back-cover copy, platform blurbs, serial launch plans, chapter title strategy, submission positioning, or commercial packaging.
 
 ## Operating Contract
@@ -278,6 +280,8 @@ Create chapter outlines, arcs, beats, plot maps, and escalation plans.
 ### 4a. Story Quality Engine Mode
 
 Read `references/story-quality-engine.md` when the user asks how to write a good story, whether an idea works, or how a top-tier novelist would improve the whole story. Diagnose reader promise, protagonist engine, conflict design, antagonist leverage, stakes, plot logic, theme through action, scene engine, emotional residue, and ending quality before polishing prose.
+
+For fate or ending work, use the fate-reversal reference. Ground the outcome in established choices or pressures, compare only options within scope, and keep proposed fates separate from author-confirmed canon.
 
 ### 5. Character Mode
 

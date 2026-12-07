@@ -12,6 +12,7 @@ from pathlib import Path
 REQUIRED_REFERENCES = [
     "story-craft-checklists.md",
     "story-quality-engine.md",
+    "fate-reversal.md",
     "genre-patterns.md",
     "dialogue-style-guide.md",
     "revision-rubric.md",
@@ -22,6 +23,7 @@ REQUIRED_REFERENCES = [
     "pacing-doctor.md",
     "novel-completion-coach.md",
     "prose-style-lab.md",
+    "plain-sketch-revision.md",
     "publishing-package.md",
 ]
 

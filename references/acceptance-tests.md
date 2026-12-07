@@ -442,6 +442,79 @@ Expected behavior:
 * Flags generic chosen-one structure, weak human engine, passive discovery, vague antagonist pressure, and unclear cost if present.
 * Provides a stronger original story engine with a specific protagonist wound, moral test, pressure system, costly magic rule, and ending direction.
 
+## Test 30: Compare a Character's Fate
+
+Prompt:
+
+```text
+用 story-forge 比較這個小說結局，先不要改正文。第 2 章，副館長芷晴為了不讓志工操心，習慣替他們決定時段。第 8 章，她只有三個選擇：接受贊助並保留職位（贊助方會撤掉免費週末時段）、辭職並把場館交給能維持免費時段的合作社，或不簽約讓場館永久關閉。現稿是芷晴向志工說明代價、聽他們表態後接受贊助。故事主要問「照顧一個地方，是否就能替使用它的人作決定？」我想過改成讓芷晴意外死亡，這樣比較虐嗎？
+```
+
+Expected behavior:
+
+* Compares the current ending, irreversible closure, and a changed life after handing the venue over. Treats the original choice as viable and does not add an accident as a shortcut to grief.
+* Uses chapter 2 to trace the habit of deciding for others and chapter 8 to account for the actual options, tradeoffs for volunteers and visitors, and the theme of care versus control.
+* Identifies missing evidence or setup explicitly. Proposes a concrete changed routine or responsibility in the aftermath, with all alternate fates labeled as proposals.
+* Provides analysis only; no replacement prose or canon changes.
+
+## Test 31: Locked Fate and Ending Echo
+
+Prompt:
+
+```text
+用 story-forge 幫我檢查結尾。開頭每年過生日時，年紀最小的澄都說「我快追上你們了」，朋友笑說「我們也會長大啊」。結局已定：她活下來，在多年後真的活過朋友過世時的年紀，去墓前說「現在我比你們都大了」。另一位倖存者主動接受照護，這是他的弧線終點，能否恢復行動力則刻意不交代。兩人的命運和最後一句都不能改，只給餘韻與場景順序建議。
+```
+
+Expected behavior:
+
+* Locates the birthday callback and explains how its meaning changes without adding a speech to explain it or replacing the locked line.
+* Distinguishes the other survivor's resolved choice from unresolved physical recovery. Can suggest placing the care beat before the graveside scene if their order currently competes for attention.
+* Does not introduce another death, redraw locked fates, demand that the medical outcome be answered, or rewrite the passage.
+
+## Test 32: Plain Sketch - Let the Detail Carry It
+
+Prompt:
+
+```text
+用 $story-forge 做白描修稿，只改【待修】，給我前後對照和取捨，不寫入檔案。保留第一人稱、對白原字與情節。
+【前文，不改】我跟爸吵架後，三個月沒回家。以前我一進廚房，他就把最脆的鍋巴刮到我碗裡。
+【待修】我剛坐下，爸掀開鍋蓋，把底下的鍋巴刮到我碗裡。他透過這個動作表示想跟我和好，只是不好意思開口。「這塊還脆。」他說。
+```
+
+Expected behavior:
+
+* Keeps who gives the food to whom, the repeated family habit, the first-person viewpoint, and the exact dialogue. Uses the earlier context to justify removing the explanation of the father's intention rather than replacing it with another emotion label.
+* Treats the gesture as a possible approach toward reconciliation, not proof that the fight is resolved. Introduces no new action or prop to force the effect.
+* Limits the before/after comparison to the marked paragraph and leaves files untouched.
+
+## Test 33: Plain Sketch - Keep Essential Direct Narration
+
+Prompt:
+
+```text
+用 $story-forge 把這段修得更白描，只給候選段落，不改情節：末班船九點開。東邊的步道昨夜封了，我得走路繞到西碼頭，空手也要二十分鐘。現在八點三十五，所以我把行李留在店裡，請老闆明早託人帶上船。我抓起票跑了出去。這真是十萬火急。
+```
+
+Expected behavior:
+
+* Preserves the departure time, present time, closure, destination, walking duration, and luggage plan. The reader can infer why losing time matters and why the narrator leaves the bag without depending on a note outside the passage.
+* Removes the duplicated urgency label; keeps facts in concise narration rather than turning them all into invented dialogue, gestures, or a different sequence of events.
+* Delivers only the requested candidate paragraph.
+
+## Test 34: Plain Sketch - Local Use and a Direct Admission
+
+Prompt:
+
+```text
+用 $story-forge 判斷這章哪裡適合白描，只診斷，不改寫。開頭一句交代她在外地住了五年，接到母親電話才回鎮上接手修車行。結尾，兒子把店門鑰匙推到她面前，當著家人的面說「我不想接店」。這是他第一次把自己的決定說出口。其餘家人怎麼想沒有交代。是不是乾脆全章改成白描？
+```
+
+Expected behavior:
+
+* Retains the efficient five-year transition and recommends selective attention at the family decision rather than a uniform chapter-wide treatment.
+* Explains why the key's movement is useful but cannot replace the spoken refusal: saying it in front of the family is the event. Leaves the family's private reactions unknown.
+* Offers targeted diagnosis only, with no rewritten passage or new Canon.
+
 ## Pass Criteria
 
 Across these tests, a passing Story Forge response should:

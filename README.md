@@ -20,12 +20,14 @@ story-forge helps Codex act as a strict novelist, story doctor, pacing doctor, l
 | Mode | What it helps with |
 | --- | --- |
 | Story Quality Engine | Diagnose whether a story has a strong reader promise, protagonist engine, conflict design, stakes, theme, plot logic, emotional payoff, and earned ending. |
+| [Fate Reversal](references/fate-reversal.md) | Compare endings by setup, character choices, irreversible losses, and the life left afterward, without equating tragedy with more deaths. |
 | Novel Completion Coach | Launch a novel, build a full-book roadmap, write chapter by chapter, diagnose writer's block, track continuity, and revise by draft stage. |
 | Pacing Doctor | Fix dragging setup, rushed climaxes, weak chapter hooks, reveal timing, event-list narration, and whole-book rhythm. |
 | Story Doctor | Diagnose weak scenes, flat conflict, missing costs, unclear motivation, continuity breaks, and genre promise failures. |
 | Dialogue Coach | Rewrite character-specific dialogue with subtext, pressure, interruption, and distinct voice. |
 | Mature 18+ Editor | Handle adult themes with consent awareness, psychological consequence, boundaries, and character truth. |
 | Prose Style Lab | Diagnose POV distance, sentence rhythm, imagery, narrative density, cold/warm tone, and humor. |
+| [Plain-Sketch Revision (白描)](references/plain-sketch-revision.md) | Choose what to show, leave implied, or state directly without flattening the whole manuscript into one voice. |
 | Publishing Package | Prepare query letters, synopsis, blurbs, serial launch plans, and chapter title strategies. |
 
 ## Structure
@@ -103,6 +105,10 @@ git diff --check
 ```
 
 ```text
+用 $story-forge 幫我比較這個角色的三種結局：保留現稿、付出不可逆代價、活下來但處境改變。請指出各版本的前文依據、角色選擇、代價與後續影響。只給分析與候選方案，不改正文或已定設定。
+```
+
+```text
 用 $story-forge 陪我寫第七章。先定本章目標、衝突、揭露、代價、鉤子，再寫正文。
 ```
 
@@ -112,6 +118,10 @@ git diff --check
 
 ```text
 用 $story-forge 幫我安排修稿。請分成初稿、結構稿、角色稿、節奏稿、對話稿、文風稿。
+```
+
+```text
+用 $story-forge 幫我對下面這一幕做白描修稿。保留原本視角、口吻和情節，給我改寫前後對照，說明哪些細節要留、哪些解釋可刪、什麼仍該直接交代。不要改其他段落。
 ```
 
 ## English Guide
@@ -182,6 +192,7 @@ Start with these examples when calibrating the skill:
 * [Continuity ledger](examples/04-continuity-ledger.md)
 * [Second-draft restructure](examples/05-second-draft-restructure.md)
 * [Mature boundary repair](examples/06-mature-boundary-repair.md)
+* [白描修稿：三組改寫前後對照](references/plain-sketch-revision.md#before-and-after)
 
 ## Version
 

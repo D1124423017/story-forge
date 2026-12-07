@@ -2,6 +2,8 @@
 
 Use this reference when the user asks for prose voice, narrative style, POV texture, sentence rhythm, imagery, density, humor, literary polish, or a style pass after structure works.
 
+For 白描 or 留白, use [Plain-Sketch Revision](plain-sketch-revision.md) to identify details worth keeping and information that still needs to be stated.
+
 ## Core Principle
 
 Style is not decoration. Style controls distance, attention, emotion, authority, texture, and reader trust.
